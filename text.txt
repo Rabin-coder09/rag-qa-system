@@ -1,0 +1,8 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+Machine Learning is a subset of AI that allows systems to learn from data.
+Deep Learning uses neural networks with many layers to analyze data.
+Python is the most popular programming language for AI and machine learning.
+FastAPI is a modern web framework for building APIs with Python.
+RAG stands for Retrieval Augmented Generation which combines search with AI generation.
+FAISS is a library for efficient similarity search developed by Facebook.
+Embeddings are numerical representations of text used in AI systems.
